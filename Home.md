@@ -4,3 +4,9 @@ Virker lidt : make CONFIG=PrinterbotSimple1609 SETTINGS_FILE="settings_Printrbot
 
 Dårlig -> g2core_gShield_Test5.bin   
 Bedre -> g2core_TestV9-g2v9k.bin (Der er forbindelse)
+
+g2core_PrinterbotSimple1609-gShield_6.bin
+// Ymin
+#define DI3_MODE                          IO_ACTIVE_HIGH
+#define DI3_ACTION                        INPUT_ACTION_NONE
+#define DI3_FUNCTION                      INPUT_FUNCTION_NONE
