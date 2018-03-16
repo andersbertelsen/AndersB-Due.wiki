@@ -10,3 +10,10 @@ g2core_PrinterbotSimple1609-gShield_6.bin
 #define DI3_MODE                          IO_ACTIVE_HIGH
 #define DI3_ACTION                        INPUT_ACTION_NONE
 #define DI3_FUNCTION                      INPUT_FUNCTION_NONE
+
+
+g2core_PrinterbotSimple1609-gShield_7.bin
+// Ymin
+#define DI3_MODE                          IO_ACTIVE_LOW
+#define DI3_ACTION                        INPUT_ACTION_NONE
+#define DI3_FUNCTION                      INPUT_FUNCTION_NONE
